@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XOX Arena</title>
+    <link rel="stylesheet" href="xox.css">
+</head>
+<body>
+
+    <div class="background-glow glow-1"></div>
+    <div class="background-glow glow-2"></div>
+
+    <div class="game-container">
+
+        <header class="header">
+            <div class="logo">XOX<span>ARENA</span></div>
+            <div class="badge">🎮 OYUN MODU</div>
+        </header>
+
+        <main>
+
+            <section class="hero">
+                <h1>XOX <span>ARENA</span></h1>
+                <p>Rakibini yen, şampiyon ol!</p>
+            </section>
+
+            <!-- OYUN MODU -->
+            <section class="mode-section">
+                <h3>OYUN MODUNU SEÇ</h3>
+
+                <div class="mode-buttons">
+                    <button class="mode-btn active" id="twoPlayerBtn">
+                        👥 2 Oyuncu
+                    </button>
+
+                    <button class="mode-btn" id="computerBtn">
+                        🤖 Bilgisayara Karşı
+                    </button>
+                </div>
+            </section>
+
+            <!-- SKOR TABLOSU -->
+            <section class="scoreboard">
+
+                <div class="score-card x-card">
+                    <div class="player-icon">✕</div>
+                    <div class="player-name" id="playerXName">Oyuncu X</div>
+                    <div class="score" id="scoreX">0</div>
+                </div>
+
+                <div class="score-card draw-card">
+                    <div class="player-icon">🤝</div>
+                    <div class="player-name">Beraberlik</div>
+                    <div class="score" id="scoreDraw">0</div>
+                </div>
+
+                <div class="score-card o-card">
+                    <div class="player-icon">○</div>
+                    <div class="player-name" id="playerOName">Oyuncu O</div>
+                    <div class="score" id="scoreO">0</div>
+                </div>
+
+            </section>
+
+            <!-- SIRA BİLGİSİ -->
+            <section class="turn-section">
+                <div class="turn-indicator" id="turnIndicator">
+                    <span id="turnIcon">✕</span>
+                    <span id="turnText">X Oyuncusunun Sırası</span>
+                </div>
+            </section>
+
+            <!-- OYUN TAHTASI -->
+            <section class="game-board" id="gameBoard">
+
+                <button class="cell" data-index="0"></button>
+                <button class="cell" data-index="1"></button>
+                <button class="cell" data-index="2"></button>
+                <button class="cell" data-index="2"></button>
+                
+
+                <button class="cell" data-index="3"></button>
+                <button class="cell" data-index="4"></button>
+                <button class="cell" data-index="5"></button>
+
+                <button class="cell" data-index="6"></button>
+                <button class="cell" data-index="7"></button>
+                <button class="cell" data-index="8"></button>
+
+
+                <button class="cell" data-index="9"></button>
+                <button class="cell" data-index="10"></button>
+                <button class="cell" data-index="11"></button>
+
+            </section>
+
+            <!-- SONUÇ -->
+            <div id="resultMessage" class="result-message hidden">
+                <h2 id="resultTitle">🎉 Kazandın!</h2>
+                <p id="resultText"></p>
+            </div>
+
+            <!-- BUTONLAR -->
+            <section class="controls">
+
+                <button class="restart-btn" id="restartBtn">
+                    🔄 Yeni Tur
+                </button>
+
+                <button class="reset-score-btn" id="resetScoreBtn">
+                    🗑️ Skorları Sıfırla
+                </button>
+
+            </section>
+
+        </main>
+
+        <footer>
+            <p> XOX ARENA © 2026 | İyi oyunlar! </p>
+        </footer>
+
+    </div>
+
+    <script src="xox.js"></script>
+
+</body>
+</html>

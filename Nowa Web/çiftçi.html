@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çiftliğim - Tarım Simülatörü</title>
+    <link rel="stylesheet" href="çiflik.css">
+</head>
+<body>
+
+<div class="game">
+
+    <!-- ÜST BAŞLIK -->
+    <header class="topbar">
+        <div class="logo">
+            🌾 <span>ÇİFTLİĞİM</span>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <span>💰</span>
+                <b id="money">250</b> TL
+            </div>
+
+            <div class="stat">
+                <span>📅</span>
+                <b id="day">1</b>. Gün
+            </div>
+
+            <div class="stat">
+                <span>⭐</span>
+                <b id="level">1</b> Seviye
+            </div>
+        </div>
+    </header>
+
+    <!-- BİLGİ ALANI -->
+    <section class="welcome">
+        <div>
+            <h1>Kendi çiftliğini kur! 🌱</h1>
+            <p>Ek, büyüt, hasat et ve zengin ol.</p>
+        </div>
+
+        <button class="day-button" id="nextDayBtn">
+            🌙 GÜNÜ TAMAMLA
+        </button>
+    </section>
+
+    <!-- OYUN ALANI -->
+    <main class="layout">
+
+        <!-- SOL TARAF -->
+        <section class="farm-section">
+
+            <div class="farm-header">
+                <h2>🚜 Tarlam</h2>
+                <span id="farmInfo">36 Tarla</span>
+            </div>
+
+            <div class="farm-scene">
+
+                <div class="farm-decor">
+                    <div class="farm-house">
+                        🏡
+                    </div>
+
+                    <div class="farm-tree">
+                        🌳
+                    </div>
+
+                    <div class="farm-tree">
+                        🌲
+                    </div>
+
+                    <div class="farm-barn">
+                        🏚️
+                    </div>
+                </div>
+
+                <div class="farm-grid" id="farmGrid"></div>
+
+                <div class="farm-footer">
+                    <span>🌻 Çiftliğine hoş geldin!</span>
+                    <span>💧 Bitkilerini sulamayı unutma</span>
+                </div>
+
+            </div>
+
+            <!-- ARAÇLAR -->
+            <div class="tools">
+                <h3>🛠️ Araçlar</h3>
+
+                <div class="tool-list">
+
+                    <button class="tool active" data-tool="plant">
+                        <span>🌱</span>
+                        <b>Ekim</b>
+                    </button>
+
+                    <button class="tool" data-tool="water">
+                        <span>💧</span>
+                        <b>Sulama</b>
+                    </button>
+
+                    <button class="tool" data-tool="harvest">
+                        <span>🌾</span>
+                        <b>Hasat</b>
+                    </button>
+
+                </div>
+
+                <p id="toolDescription">
+                    Boş bir tarlaya tıklayarak seçili tohumu ek.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- SAĞ PANEL -->
+        <aside class="sidebar">
+
+            <!-- TOHUM SEÇİMİ -->
+            <section class="panel">
+                <h3>🌱 Tohum Seç</h3>
+
+                <div class="seed-list" id="seedList"></div>
+            </section>
+
+            <!-- MARKET -->
+            <section class="panel market">
+
+                <h3>🛒 Tohum Marketi</h3>
+
+                <div id="marketList"></div>
+
+            </section>
+
+            <!-- ENVANTER -->
+            <section class="panel">
+
+                <h3>🎒 Envanter</h3>
+
+                <div id="inventory"></div>
+
+                <button class="sell-all" id="sellAllBtn">
+                    💰 Bütün Ürünleri Sat
+                </button>
+
+            </section>
+
+        </aside>
+
+    </main>
+
+    <!-- BİLGİ MESAJI -->
+    <div class="toast" id="toast"></div>
+
+    <footer>
+        <p>🌿 ÇİFTLİĞİM | Tarım Simülatörü</p>
+        <button id="resetBtn">🔄 Oyunu Sıfırla</button>
+    </footer>
+
+</div>
+
+<script src="çiftçi.js"></script>
+</body>
+</html>
